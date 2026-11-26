@@ -17,3 +17,11 @@ AGENTS.md
 work/
 
 docs/superpowers/
+
+# 运行时凭据与配置（绝不入库）
+auth.json
+*auth*.json
+config.toml
+*.config.toml
+settings.json
+*.patch
